@@ -26,7 +26,7 @@ Se é sua primeira vez, vamos ser rápidos para você experimentar a Smartcoin. 
 
 **3)** Por último inclua o código abaixo para inserir Smart Checkout na sua página:
 ````html
-<form id="formId" action="https://callback_url" method="POST">
+<form id="formId" action="https://smartcheckout.herokuapp.com/" method="POST">
    <script src="https://checkout.smartcoin.com.br/smart_checkout.js"
       data-description="Hello world!"
       data-amount="100"
@@ -34,6 +34,7 @@ Se é sua primeira vez, vamos ser rápidos para você experimentar a Smartcoin. 
     </script>
  </form>
 ````
+**Aviso:** A URL do atributo action do form é um exemplo e deve ser substituida pela sua. [Veja nosso exemplo](https://github.com/smartcoinpayments/smartcoin-heroku).
 
 **4)** Agora é só testar e experimentar sua nova experiência de compra! :)
 
