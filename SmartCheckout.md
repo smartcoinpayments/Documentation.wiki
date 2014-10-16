@@ -3,7 +3,7 @@
 O Smart Checkout é o componente web/mobile da [Smartcoin](https://smartcoin.com.br) que permite você vender sem ao menos precisar de uma plataforma de e-commerce. Basta incluir a linha de código abaixo na sua página, personalizada com as suas configurações, e vender! :)
 
 ````html
-<form id="formId" action="https://callback_url" method="POST">
+<form id="formId" action="https://smartcheckout.herokuapp.com/" method="POST">
    <script src="https://checkout.smartcoin.com.br/smart_checkout.js"
       data-description="description"
       data-amount="amount in cents R$1,00 will be 100"
