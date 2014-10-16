@@ -45,6 +45,7 @@ Para obter suas prórias chaves, visite o website da [Smartcoin](https://smartco
 2. Bibliotecas:
     * [- PHP](https://github.com/smartcoinpayments/smartcoin-php)
     * [- Ruby](https://github.com/smartcoinpayments/smartcoin-ruby)
-1. Plugins:
+3. Plugins:
     * [- WooCommerce](https://github.com/smartcoinpayments/smartcoin-woo)
     * [- PrestaShop](https://github.com/smartcoinpayments/smartcoin-prestashop)
+4. [Solução com Heroku](https://github.com/smartcoinpayments/smartcoin-heroku)
