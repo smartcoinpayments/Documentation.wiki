@@ -13,7 +13,7 @@ Se é sua primeira vez, vamos ser rápidos para você experimentar a Smartcoin. 
 **2)** Em seguida inclua o Smartcoin JS no final do head de todas as suas páginas:
 ````html
 <script type="text/javascript">
-  var _smartcoin_api_key = 'pk_test_3ac0794848c339';
+  var _smartcoin_api_key = 'pk_test_407d1f51a61756';
 
   var headTag = document.getElementsByTagName("head")[0];
   var smartTag = document.createElement('script');
