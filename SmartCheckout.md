@@ -25,8 +25,8 @@ data-custom-fields="name,product_id,.." //Caso o seu formulário tenha campos qu
 
 O callback_url irá ser a URL que o Smart Checkout irá chamar no seu servidor para efetivamente realizar a cobrança. Essa url pode ser uma do Wordpress (no seu caso), ou uma do [Heroku](https://www.heroku.com/) [(veja a solução aqui)](https://github.com/smartcoinpayments/smartcoin-heroku). Veja um exemplo em PHP abaixo:
 ````php
-Smartcoin::api_key('pk_test_3ac0794848c339'); // Config API Key
-Smartcoin::api_secret('sk_test_8bec997b7a0ea1'); // Config Secret Key
+Smartcoin::api_key('pk_test_407d1f51a61756'); // Config API Key
+Smartcoin::api_secret('sk_test_86e4486a0078b2'); // Config Secret Key
 
 $charge = Charge::create($_POST);
 // faça algo, como verificar se o pagamento foi confirmado
