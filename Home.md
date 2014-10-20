@@ -5,12 +5,13 @@ Vamos começar!
 ### Primeira vez?
 Se é sua primeira vez, vamos ser rápidos para você experimentar a Smartcoin. Queremos te mostrar como mudar a forma de fazer pagamentos online no Brasil.
 
-**1)** Inclua o [jQuery](http://jquery.com/) no head de todas as suas páginas:
+
+**1)** Inclua o [jQuery](http://jquery.com/) (versão 1.7.0 ou posterior)  no head de todas as suas páginas (código abaixo):
 ````html
 <script src="https://ajax.googleapis.com/ajax/libs/jquery/2.1.1/jquery.min.js"></script>
 ````
 
-**2)** Em seguida inclua o Smartcoin JS no final do head de todas as suas páginas:
+**2)** Em seguida inclua o Smartcoin JS no final do head de todas as suas páginas (código abaixo):
 ````html
 <script type="text/javascript">
   var _smartcoin_api_key = 'pk_test_407d1f51a61756';
@@ -24,8 +25,9 @@ Se é sua primeira vez, vamos ser rápidos para você experimentar a Smartcoin. 
 </script>
 ````
 
-**3)** Por último inclua o código abaixo para inserir Smart Checkout na sua página:
+**3)** Por último inclua o código abaixo para inserir Smart Checkout na sua página de checkout (código abaixo):
 ````html
+<!-- A URL do action é apenas para o demo deste tutorial. Você deve criar a sua própria para fazer a sua integração  -->
 <form id="formId" action="https://smartcheckout.herokuapp.com/" method="POST">
    <script src="https://checkout.smartcoin.com.br/smart_checkout.js"
       data-description="Hello world!"
@@ -34,6 +36,8 @@ Se é sua primeira vez, vamos ser rápidos para você experimentar a Smartcoin. 
     </script>
  </form>
 ````
+**AVISO:** Lembre-se de trocar os parâmetros de configuração e URLs do Smart Checkout, quando usar este tutorial em seu projeto.
+
 **Aviso:** A URL do atributo action do form é um exemplo e deve ser substituida pela sua. [Veja nosso exemplo](https://github.com/smartcoinpayments/smartcoin-heroku).
 
 **4)** Agora é só testar e experimentar sua nova experiência de compra! :)
