@@ -1,9 +1,10 @@
-# SmartCheckout
+# Smart Checkout
 
-O Smart Checkout é o componente web/mobile da [Smartcoin](https://smartcoin.com.br) que permite você vender sem ao menos precisar de uma plataforma de e-commerce. Basta incluir a linha de código abaixo na sua página, personalizada com as suas configurações, e vender! :)
+O Smart Checkout é o componente web/mobile da [Smartcoin](https://smartcoin.com.br) que permite você vender sem ao menos precisar de uma plataforma de e-commerce. Basta incluir a linha de código abaixo na sua página, personalizada com as suas configurações! :)
 
+(código exemplo)
 ````html
-<form id="formId" action="https://smartcheckout.herokuapp.com/" method="POST">
+<form id="formId" action="callback_url" method="POST">
    <script src="https://checkout.smartcoin.com.br/smart_checkout.js"
       data-description="description"
       data-amount="amount in cents R$1,00 will be 100"
@@ -23,14 +24,7 @@ data-before-validation="" //Caso o seu formulário tenha campos que precisem ser
 data-custom-fields="name,product_id,.." //Caso o seu formulário tenha campos que precisem ser repassados para o servidor, indique os campos pelo atributo id separados por vírgula
 ````
 
-O callback_url irá ser a URL que o Smart Checkout irá chamar no seu servidor para efetivamente realizar a cobrança. Essa url pode ser uma do Wordpress (no seu caso), ou uma do [Heroku](https://www.heroku.com/) [(veja a solução aqui)](https://github.com/smartcoinpayments/smartcoin-heroku). Veja um exemplo em PHP abaixo:
-````php
-Smartcoin::api_key('pk_test_407d1f51a61756'); // Config API Key
-Smartcoin::api_secret('sk_test_86e4486a0078b2'); // Config Secret Key
+O callback_url irá ser a URL que o Smart Checkout irá chamar no seu servidor para efetivamente realizar a cobrança. [Veja o exemplo](https://github.com/smartcoinpayments/smartcoin-heroku) de como criar uma URL para callback usando o [Heroku](https://www.heroku.com/).
 
-$charge = Charge::create($_POST);
-// faça algo, como verificar se o pagamento foi confirmado
-echo $charge->to_json();
-````
-
+###Saiba mais como enviar as cobrança pelo seu servidor para a Smartcoin:
 Para ver as soluções em [PHP](https://github.com/smartcoinpayments/smartcoin-php) e [Ruby](https://github.com/smartcoinpayments/smartcoin-ruby), visite o [Github da Smartcoin](https://github.com/smartcoinpayments)
