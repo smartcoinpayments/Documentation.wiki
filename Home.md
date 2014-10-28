@@ -36,7 +36,7 @@ Se é sua primeira vez, vamos ser rápidos para você experimentar a Smartcoin. 
     </script>
  </form>
 ````
-**Aviso 1:** O mais legal que é possível fazer várias personalizações do Smart Checkout, [veja aqui como](https://github.com/smartcoinpayments/Documentation/wiki/SmartCheckout).
+**Aviso 1:** O mais legal que é possível fazer várias personalizações do Smart Checkout, [veja aqui como](https://github.com/smartcoinpayments/Documentation/wiki/Smart-Checkout).
 
 **Aviso 2:** A URL do atributo action do form é um exemplo e deve ser substituida pela sua. [Veja nosso exemplo](https://github.com/smartcoinpayments/smartcoin-heroku) de como criar um serviço no Heroku para processar as suas transações.
 
