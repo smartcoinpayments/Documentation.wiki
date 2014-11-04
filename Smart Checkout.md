@@ -22,9 +22,19 @@ data-shipping-weight="250" // Se habilitou o cálculo do frete, é preciso indic
 data-shipping-cep="22280-110" //Se habilitou o cálculo do frete, é preciso indicar o CEP de origem
 data-before-validation="" //Caso o seu formulário tenha campos que precisem ser validados antes da abertura do Smart Checkout, é possível indicar qual o método javascript que deve ser chamado para realizar a validação 
 data-custom-fields="name,product_id,.." //Caso o seu formulário tenha campos que precisem ser repassados para o servidor, indique os campos pelo atributo id separados por vírgula
+data-credit-card-only='yes' //Se quiser aceitar apenas cartão de crédito como pagamento
+data-after-success='' //Se após a confirmação de pagamento bem sucedido, houver a necessidade de uma ação, é possível charmar uma função javascript para redirecionar ou alguma outra ação desejada.
 ````
 
 O callback_url irá ser a URL que o Smart Checkout irá chamar no seu servidor para efetivamente realizar a cobrança. [Veja o exemplo](https://github.com/smartcoinpayments/smartcoin-heroku) de como criar uma URL para callback usando o [Heroku](https://www.heroku.com/).
+
+### Style
+É possível mudar o estilo do botão do Smart Checkout. Para isso, basta sobre escrever o  estilo da classe CSS **smartcoin-custom-button**, como o exemplo abaixo:
+````css
+.smartcoin-custom-button {
+   background: orange;
+}
+````
 
 ###Saiba mais como enviar as cobrança pelo seu servidor para a Smartcoin:
 Para ver as soluções em [PHP](https://github.com/smartcoinpayments/smartcoin-php) e [Ruby](https://github.com/smartcoinpayments/smartcoin-ruby), visite o [Github da Smartcoin](https://github.com/smartcoinpayments)
