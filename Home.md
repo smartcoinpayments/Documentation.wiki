@@ -53,4 +53,5 @@ Para obter suas prórias chaves de acesso a API da Smartcoin, visite o website d
 3. Plugins (faça integração com sua plataforma de e-commerce de forma rápida e fácil):
     * [- WooCommerce](https://github.com/smartcoinpayments/smartcoin-woo)
     * [- PrestaShop](https://github.com/smartcoinpayments/smartcoin-prestashop)
-4. [Solução com Heroku](https://github.com/smartcoinpayments/smartcoin-heroku)
+4. [Webhook](https://github.com/smartcoinpayments/Documentation/wiki/Webhook) 
+5. [Solução com Heroku](https://github.com/smartcoinpayments/smartcoin-heroku)
