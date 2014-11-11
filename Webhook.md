@@ -4,7 +4,7 @@ Todas as ações de cobrança na [Smartcoin](https://smartcoin.com.br/) geram ev
 
 Para cadastrar webhooks, entre no Smart Manage, vá no **Menu->Ajustes->Webhooks**. Lá você pode adicionar, editar ou remover webhooks tanto para o ambiente 'test', quanto para o ambiente 'live'.
 
-###Reposta
+###Resposta
 Quando ocorre a criação, ou alteração de uma cobrança, os eventos são gerados e enviados. Esses eventos tem  são JSON com a seguinte estrutura:
 
 ````json
