@@ -1,6 +1,6 @@
 # Smart Checkout
 
-O Smart Checkout é o componente web/mobile da [Smartcoin](https://smartcoin.com.br) que permite você vender sem ao menos precisar de uma plataforma de e-commerce. Basta incluir a linha de código abaixo na sua página, personalizada com as suas configurações! :)
+O Smart Checkout é o componente web/mobile da <a href="https://smartcoin.com.br/" target="_blank">Smartcoin</a> que permite realizar vendas ainda que você não possua uma plataforma de e-commerce. Basta incluir a linha de código abaixo na sua página, personalizada com as suas configurações! :)
 
 (código exemplo)
 ````html
@@ -15,7 +15,7 @@ O Smart Checkout é o componente web/mobile da [Smartcoin](https://smartcoin.com
 
 Você pode personalizar a experiência de compra de seu cliente com as seguintes opções:
 ````js
-data-email="example@smartcoin.com.br" //Se quiser passar o email do seu cliente pré-configurado
+data-email="example@smartcoin.com.br" //Se quiser passar o e-mail do seu cliente pré-configurado
 data-address="yes" // Para requisitar os endereços de entrega e de fatura
 data-shipping-calculator="yes" // Se quiser que o Smart Checkout calcule o valor do frete através dos Correios
 data-shipping-weight="250" // Se habilitou o cálculo do frete, é preciso indicar o peso do produto em gramas
@@ -23,10 +23,10 @@ data-shipping-cep="22280-110" //Se habilitou o cálculo do frete, é preciso ind
 data-before-validation="" //Caso o seu formulário tenha campos que precisem ser validados antes da abertura do Smart Checkout, é possível indicar qual o método javascript que deve ser chamado para realizar a validação 
 data-custom-fields="name,product_id,.." //Caso o seu formulário tenha campos que precisem ser repassados para o servidor, indique os campos pelo atributo id separados por vírgula
 data-credit-card-only='yes' //Se quiser aceitar apenas cartão de crédito como pagamento
-data-after-success='' //Se após a confirmação de pagamento bem sucedido, houver a necessidade de uma ação, é possível charmar uma função javascript para redirecionar ou alguma outra ação desejada.
+data-after-success='' //Se após a confirmação de pagamento bem sucedido houver a necessidade de uma ação, é possível chamar uma função javascript para redirecionar (ou qualquer outra ação que desejar).
 ````
 
-O callback_url irá ser a URL que o Smart Checkout irá chamar no seu servidor para efetivamente realizar a cobrança. [Veja o exemplo](https://github.com/smartcoinpayments/smartcoin-heroku) de como criar uma URL para callback usando o [Heroku](https://www.heroku.com/).
+O callback_url irá ser a URL que o Smart Checkout irá chamar no seu servidor para efetivamente realizar a cobrança. <a href="https://github.com/smartcoinpayments/smartcoin-heroku" target="_blank">Veja o exemplo</a> de como criar uma URL para callback usando o <a href="https://www.heroku.com/" target="_blank">Heroku</a>.
 
 ### Style
 É possível mudar o estilo do botão do Smart Checkout. Para isso, basta sobre escrever o  estilo da classe CSS **smartcoin-custom-button**, como o exemplo abaixo:
@@ -37,4 +37,4 @@ O callback_url irá ser a URL que o Smart Checkout irá chamar no seu servidor p
 ````
 
 ###Saiba mais como enviar as cobrança pelo seu servidor para a Smartcoin:
-Para ver as soluções em [PHP](https://github.com/smartcoinpayments/smartcoin-php) e [Ruby](https://github.com/smartcoinpayments/smartcoin-ruby), visite o [Github da Smartcoin](https://github.com/smartcoinpayments)
+Para ver as soluções em <a href="https://github.com/smartcoinpayments/smartcoin-php" target="_blank">PHP</a> e <a href="https://github.com/smartcoinpayments/smartcoin-ruby" target="_blank">Ruby</a>, visite o <a href="https://github.com/smartcoinpayments" target="_blank">Github da Smartcoin</a>.
