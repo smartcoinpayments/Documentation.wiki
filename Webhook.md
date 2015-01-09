@@ -1,11 +1,11 @@
 #Webhook
 
-Todas as ações de cobrança na [Smartcoin](https://smartcoin.com.br/) geram eventos que podem ser enviados para URLs que você tenha cadastrado no [Smart Manage](https://manage.smartcoin.com.br), os [Webhooks](http://en.wikipedia.org/wiki/Webhook).
+Todas as ações de cobrança na <a href="https://smartcoin.com.br/" target="_blank">Smartcoin</a> geram eventos que podem ser enviados para URLs que você tenha cadastrado no <a href="https://manage.smartcoin.com.br" target="_blank">Smart Manage</a>: os <a href="https://en.wikipedia.org/wiki/Webhook" target="_blank">Webhooks</a>. Essa função lhe permitirá, por exemplo, ser informado sobre as alterações de status de pagamentos ou outros eventos.
 
 Para cadastrar webhooks, entre no Smart Manage, vá no **Menu->Ajustes->Webhooks**. Lá você pode adicionar, editar ou remover webhooks tanto para o ambiente 'test', quanto para o ambiente 'live'.
 
 ###Resposta
-Quando ocorre a criação, ou alteração de uma cobrança, os eventos são gerados e enviados. Esses eventos tem  são JSON com a seguinte estrutura:
+Quando ocorre a criação ou alteração de uma cobrança, os eventos são gerados e enviados. Esses eventos são JSON com a seguinte estrutura:
 
 ````json
 {
