@@ -11,7 +11,7 @@ Se é sua primeira vez, vamos ser rápidos para você experimentar a Smartcoin. 
 <script src="https://ajax.googleapis.com/ajax/libs/jquery/2.1.1/jquery.min.js"></script>
 ````
 
-**2)** Em seguida inclua o Smartcoin JS no final do head de todas as suas páginas (código exemplo abaixo):
+**2)** Em seguida inclua o Smartcoin JS no final do **head de todas as suas páginas** (código exemplo abaixo):
 ````html
 <script type="text/javascript">
   var _smartcoin_api_key = 'pk_test_407d1f51a61756'; //caso já tenha a sua chave, troque-a para a transação aparecer no seu Manage
