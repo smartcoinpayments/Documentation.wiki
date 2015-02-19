@@ -40,6 +40,8 @@ Se é sua primeira vez, vamos ser rápidos para você experimentar a Smartcoin. 
 
 **Aviso 2:** A URL do atributo action do form é um exemplo e deve ser substituida pela sua. [Veja nosso exemplo](https://github.com/smartcoinpayments/smartcoin-heroku) de como criar um serviço no Heroku para processar as suas transações.
 
+**Aviso 3:** Quer número de cartões de teste? [Veja a lista](https://github.com/smartcoinpayments/Documentation/wiki/Cart%C3%B5es-de-Teste) dos dados para cartões de teste com sucesso ou error.
+
 **4)** Agora é só testar e experimentar sua nova experiência que o seu e-commerce irá proporcionar para os seus clientes! :)
 
 ### Minhas próprias chaves de acesso a API da Smartcoin:
