@@ -3,6 +3,8 @@ SmartCoin.js torna mais fácil a manipulação de informações de cartão de cr
 
 SmartCoin.js também possui validadores para verificar o formato de números de cartões de crédito, CVC, data de validade, e tipo de bandeira dos cartões.
 
+Neste [link](https://raw.githubusercontent.com/smartcoinpayments/Documentation/gh-pages/form.html) você pode conferir um formulário de exemplo utilizando SmartCoin.js para validação e envio dos dados aos servidores da SmartCoin.
+
 ## Incluindo SmartCoin.js
 Adicione a tag abaixo dentro do `<HEAD>` sua página para incluir jQuery na sua aplicação
 ```javascript
