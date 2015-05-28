@@ -1,9 +1,9 @@
-# SmartCoin.js
-SmartCoin.js torna mais fácil a manipulação de informações de cartão de crédito (e outros dados sensíveis) sem que essa informação seja enviada ao seu servidor de aplicação. Dessa forma as informações sensíveis do usuário são enviadas diretamente à SmartCoin via browser do cliente.
+# Smartcoin.js
+Smartcoin.js torna mais fácil a manipulação de informações de cartão de crédito (e outros dados sensíveis) sem que essa informação seja enviada ao seu servidor de aplicação. Dessa forma as informações sensíveis do usuário são enviadas diretamente à SmartCoin via browser do cliente.
 
 SmartCoin.js também possui validadores para verificar o formato de números de cartões de crédito, CVC, data de validade, e tipo de bandeira dos cartões.
 
-Neste [link](https://raw.githubusercontent.com/smartcoinpayments/Documentation/gh-pages/form.html) você pode conferir um formulário de exemplo utilizando SmartCoin.js para validação e envio dos dados aos servidores da SmartCoin.
+Você pode conferir o código de exemplo de formulário para cobrança de cartão de crédito disponível online [aqui](https://raw.githubusercontent.com/smartcoinpayments/Documentation/gh-pages/payment-form.html)
 
 ## Incluindo SmartCoin.js
 Adicione a tag abaixo dentro do `<HEAD>` sua página para incluir jQuery na sua aplicação
@@ -47,7 +47,7 @@ O primeiro argumento da função `create_token()` é um objeto JavaScript conten
 
 Você também pode fornecer um elemento `<form />` como primeiro argumento da função `create_token()`. As informações relevantes serão coletadas dos `inputs` que forem marcados com o atributo `data-smartcoin`.
 
-O segundo argumento `smartCoinResponseHandler` é uma função callback que você deve fornecer para lidar com a resposta da SmartCoin. Essa função deve agir da seguinte maneira:
+O segundo argumento `smartCoinResponseHandler` é uma função callback que você deve fornecer para lidar com a resposta da SmartCoin. Essa função deve se comportar da seguinte maneira:
 
 * Se as informações do cartão fornecidas pelo usuário retornarem um erro, notificar o usuário com a mensagem de erro.
 * Se não houverem erros na resposta (então um token de uso único foi criado com sucesso), adicionar o código do token retornado ao formulário de pagamento e enviar o formulário ao seu servidor.
@@ -118,7 +118,31 @@ Se o envio de dados para a SmartCoin falhar, o objeto `response` irá possuir co
 
 `create_token()` executa uma chamada assíncrona que invoca `smartCoinResponseHandler` assim que uma resposta é retornada dos servidores da SmartCoin.
 
-## Helpers de validação no cliente
+## Criando um Customer (Cliente)
+**SmartCoin.create_customer()**
+
+`create_customer()` cria um Customer para que você possa fazer uma cobrança a um cliente. Os dados do Customer criado podem ser acessados na sua conta do [Manage](https://manage.smartcoin.com.br/) na seção de [Clientes](https://manage.smartcoin.com.br/#/customers).
+
+Abaixo você pode ver um exemplo de criação de um Customer. Você pode criar um Customer enviando apenas o email do cliente, mas se quiser armazenar os dados de cartão de crédito para efetuar uma cobrança, vai precisar gerar um token de uso único conforme demonstrado anteriormente e enviá-lo como parâmetro.
+
+```javascript
+SmartCoin.create_customer({
+  email: 'customer@email.com',
+  token: 'tok_4635600556772085016'
+}, smartCoinResponseHandler);
+```
+
+O primeiro argumento da função `create_customer()` é um objeto JavaScript contendo as informações mínimas necessárias à criação de um cliente. Lembrando que o atributo `token` é opcional conforme consta na documentação disponível para [criação de Customers](https://smartcoin.com.br/api/#create_customer).
+
+* `email`: email do cliente em formato string, ex.: 'cliente@email.com'.
+* `token` (opcional): token de uso único gerado com a função `create_token()` em formato string, ex.: 'tok_4635600556772085016'.
+
+O segundo arumento da função `create_customer()` é uma função de callback que você deve fornecer para tratar a resposta enviada pela SmartCoin. Essa função precisa se comportar da seguinte forma:
+
+* Se os dados do cliente fornecidos retornarem um erro, notificar o usuário com a mensagem de erro.
+* Se não houverem erros na resposta então um cliente foi criado com sucesso, você pode então prosseguir com o fluxo da sua aplicação, gerando uma cobrança ao cliente por exemplo.
+
+## Helpers de validação - client-side
 **$.payment.validateCardNumber**
 
 Verifica se o formato do número está correto e se passa na checagem do algoritmo <a href="http://en.wikipedia.org/wiki/Luhn_algorithm/" target="_blank">Luhn</a>
