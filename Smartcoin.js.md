@@ -3,7 +3,7 @@ Smartcoin.js torna mais fácil a manipulação de informações de cartão de cr
 
 Smartcoin.js também possui validadores para verificar o formato de números de cartões de crédito, CVC, data de validade, e tipo de bandeira dos cartões.
 
-Você pode conferir o código de exemplo de formulário para cobrança de cartão de crédito disponível online [aqui](https://raw.githubusercontent.com/smartcoinpayments/Documentation/gh-pages/payment-form.html)
+Você pode conferir o código de exemplo de formulário para cobrança de cartão de crédito disponível online [aqui](https://smartcoinpayments.github.io/Documentation/payment-form.html)
 
 ## Incluindo Smartcoin.js
 Adicione a tag abaixo dentro do `<HEAD>` sua página para incluir jQuery na sua aplicação
